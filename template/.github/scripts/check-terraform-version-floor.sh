@@ -286,12 +286,12 @@ constraint actually admits that version: an exact-pinned root (= 1.4.6) and a
 higher example cannot both be satisfied, because Terraform enforces every
 required_version in the tree.
 
-Common culprits: optional() in a variable type and the two-argument optional()
-form need >= 1.3; nullable and moved need >= 1.1; a validation block's
-error_message form and precondition/postcondition need >= 1.2; terraform_data
-needs >= 1.4; check and import blocks need >= 1.5; removed needs >= 1.7;
-strcontains/startswith/endswith and provider:: functions need >= 1.8;
-templatestring needs >= 1.9.
+Common culprits: optional() in a variable type, the two-argument optional()
+form, and startswith/endswith need >= 1.3; nullable and moved need >= 1.1;
+a validation block's error_message form and precondition/postcondition
+need >= 1.2; terraform_data needs >= 1.4; check and import blocks and
+strcontains need >= 1.5; removed needs >= 1.7; provider:: functions
+need >= 1.8; templatestring needs >= 1.9.
 EOF
     exit 1
   fi
